@@ -1,0 +1,206 @@
+:root{--bg:#eef3f5;--c:#fff;--t:#102a3a;--m:#566d7b;--a:#0a6c80;--on:#fff;--l:#cddbe1;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0c171f;--c:#132430;--t:#e3eef2;--m:#94adba;--a:#4bbccb;--on:#06222b;--l:#2a4352;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;padding:28px 32px 48px 312px;font:15px/1.45 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--t)}
+body>*:not(aside){max-width:1180px;margin-left:auto;margin-right:auto}
+h1{font-size:26px;letter-spacing:-.01em;margin-top:0;margin-bottom:20px}
+h2{font-size:17px;margin:0 0 14px}
+section{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:18px 20px;margin:16px 0}
+#f h2{padding-bottom:10px;border-bottom:2px solid var(--a)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+label{display:grid;gap:5px;font-size:13px;color:var(--m)}
+input,select{font:inherit;width:100%;padding:9px 11px;border:1px solid var(--l);border-radius:8px;background:var(--c);color:var(--t)}
+input:hover,select:hover{border-color:var(--a)}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+button,::file-selector-button{font:inherit;font-weight:600;background:var(--a);color:var(--on);border:1px solid var(--a);border-radius:8px;padding:8px 16px;cursor:pointer}
+button:hover{filter:brightness(1.12)}
+::file-selector-button{padding:3px 10px;margin-right:8px}
+.r{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 0}
+#d .r{border-bottom:1px solid var(--l)}
+.r b{flex:1;min-width:180px}
+.r b+button{background:transparent;color:var(--a)}
+#all{width:100%;padding:12px}
+aside{position:fixed;inset:0 auto 0 0;width:280px;overflow:auto;padding:24px 18px;background:#082c3f;--c:#103c52;--t:#f0f7f9;--m:#a9c6d2;--a:#62cbd8;--on:#05232f;--l:#27566c;color:var(--t);color-scheme:dark}
+aside section{background:none;border:0;border-bottom:1px solid var(--l);border-radius:0;padding:0 0 20px;margin:0 0 12px}
+aside .r{display:grid;gap:16px}
+.pv{overflow:auto;max-height:70vh;background:#fff;color:#000}.pv table{border-collapse:collapse;font:12px Arial}.pv td{white-space:pre;padding:2px 4px;min-width:14px}
+@media(max-width:800px){body{padding:16px}aside{position:static;width:auto;border-radius:12px;margin-bottom:16px}}
+aside select{font-size:13.5px!important}
+label[hidden]{display:none}
+.lebar{grid-column:1/-1;max-width:520px}
+textarea{font:inherit;width:100%;padding:9px 11px;border:1px solid var(--l);border-radius:8px;background:var(--c);color:var(--t);resize:vertical}
+textarea:hover{border-color:var(--a)}
+/* Tata letak: dokumen di atas, lalu data yang sering diganti */
+body{padding-top:20px}
+h1{font-size:22px;margin-bottom:12px}
+section,details{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:14px 18px;margin:12px auto}
+summary{cursor:pointer;font-size:17px;font-weight:700}
+details[open] summary{margin-bottom:14px}
+#d{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+#d .r{border:1px solid var(--l);border-radius:8px;padding:10px 12px;align-content:start}
+#d .r b{flex:1 0 100%;min-width:0}
+#d button{padding:5px 14px}
+#all{padding:8px;margin-top:2px}
+.lebar{max-width:none;grid-column:span 2}
+@media(max-width:560px){.lebar{grid-column:1/-1}}
+.g>label{align-content:start}
+/* Baris 4 kolom agar field sejajar antar bagian */
+#f .g{grid-template-columns:repeat(4,minmax(0,1fr))}
+.lebar{grid-column:span 2}
+#f label:has(#pod){grid-column:span 3}
+.lebar{grid-row:span 2}
+.lebar textarea{height:100%;min-height:104px}
+.lebar{grid-template-rows:auto 1fr}
+@media(max-width:1100px){#f .g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#f .g{grid-template-columns:1fr}#f .g>label{grid-column:auto;grid-row:auto}}
+#f summary{padding-bottom:10px;border-bottom:2px solid var(--a)}
+#f details:not([open]) summary{padding-bottom:0;border-bottom:0}
+@media(max-width:1100px){#f .g>label:has(#pod){grid-column:1/-1}}
+/* Tombol info per bagian dan pop-up */
+.lonceng{float:right;padding:2px 10px;margin-top:-4px;background:transparent;border-color:var(--l)}
+body>dialog#info{width:min(640px,92vw);max-height:85vh;margin:auto;padding:0 20px 18px;background:var(--c);color:var(--t);border:1px solid var(--l);border-radius:12px}
+#info::backdrop{background:#000a}
+#info .kepala{position:sticky;top:0;background:var(--c);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-bottom:2px solid var(--a)}
+#info h2{margin:0}
+#info h3{font-size:15px;margin:16px 0 4px}
+#info dl{display:grid;grid-template-columns:170px 1fr;margin:0}
+#info dt,#info dd{margin:0;padding:6px 0;border-bottom:1px solid var(--l)}
+#info dt{color:var(--m)}
+#info p{margin:12px 0}
+#f label:has(#blno){grid-column:span 2}
+@media(max-width:560px){#f .g>label:has(#blno){grid-column:auto}}
+/* Tombol x pratinjau di kanan atas */
+#pv{position:relative}
+#pv h2{padding-right:52px}
+#close{position:absolute;top:10px;right:14px;width:38px;height:38px;padding:0;font-size:24px;line-height:1}
+/* Dokumen di sidebar kiri */
+body>aside{padding:18px 14px}
+aside #d{grid-template-columns:1fr;gap:8px}
+aside #d .r{display:flex;gap:6px;padding:8px 10px}
+aside #d .r b{font-size:13.5px}
+aside #d button{padding:3px 12px;font-size:13px}
+aside #all{margin-top:8px}
+/* Sidebar lebih lebar */
+@media(min-width:801px){body{padding-left:392px}body>aside{width:360px;padding:20px}}
+aside #d .r b{font-size:15px}
+aside #d button{padding:6px 18px;font-size:14px}
+/* Tulisan lebih jelas: lebih besar, lebih tebal, lebih kontras */
+:root{--m:#2f4756}
+@media(prefers-color-scheme:dark){:root{--m:#d3e3ea;--t:#fff;--l:#44667a}}
+body{font-size:17px;line-height:1.5}
+body>aside{--m:#d3e3ea;--t:#fff}
+h1{font-size:25px}
+#f h2,#f summary{font-size:20px}
+#f label{font-size:15px;font-weight:600}
+#f input,#f select,#f textarea,aside select{font-size:17px!important;font-weight:500;color:var(--t)}
+aside #d .r b{font-size:16px}
+aside #d button{font-size:15px}
+#info{font-size:16px}
+#f .lebar textarea{min-height:128px}
+
+/* Warna judul dan kotak isian dibedakan */
+#f label{color:#0a5d70}
+#f input,#f select,#f textarea{background:#fff;border-color:#8fb0bd}
+@media(prefers-color-scheme:dark){#f label{color:#7fdbe8}#f input,#f select,#f textarea{background:#08141c;border-color:#4d7488}}
+
+/* Tiga kotak sebaris */
+@media(min-width:1101px){#f .g{grid-template-columns:repeat(3,minmax(0,1fr))}
+#f .g>label:has(#blno){grid-column:auto}
+#f .g>label:has(#pod){grid-column:span 2}}
+
+/* Kotak ketik tanggal + tombol kalender */
+.waktu{display:flex;gap:6px;position:relative}
+.waktu button{padding:0 12px;background:transparent}
+#f .waktu input[type^=date]{position:absolute;right:0;bottom:0;width:1px;height:1px;padding:0;border:0;opacity:0;pointer-events:none}
+#f .waktu input.salah{border-color:#e5484d;outline:2px solid #e5484d}
+/* Header: logo dan judul */
+.merek{display:flex;align-items:center;gap:18px;padding:18px 22px;margin-bottom:12px;border-radius:14px;background:linear-gradient(105deg,#152a63 0%,#243b91 45%,#0f74b3 80%,#22a9df 100%);color:#fff}
+.merek img{flex:none;width:76px;height:76px;object-fit:cover;object-position:54% 50%;background:#fff;border-radius:14px}
+.merek h1{margin:0;font:800 clamp(24px,3vw,36px)/1.1 "Segoe UI",system-ui,sans-serif;letter-spacing:-.02em;color:#fff}
+.merek h1 span{font-weight:300}
+.merek p{margin:4px 0 0;font-size:15px;color:#dcefff}
+@media(max-width:560px){.merek{gap:12px;padding:14px}.merek img{width:56px;height:56px}}
+
+
+/* Warna tema: semua mengikuti --dasar (diatur dari sidebar) */
+:root{--dasar:#0f74b3;--bg:color-mix(in srgb,var(--dasar) 10%,#f6f9fb);--l:color-mix(in srgb,var(--dasar) 25%,#d5e0e5)}
+body>aside{background:color-mix(in srgb,var(--dasar) 42%,#0d3146);--c:color-mix(in srgb,var(--dasar) 35%,#17465e)}
+.merek{background:linear-gradient(105deg,color-mix(in srgb,var(--dasar) 35%,#14205a),var(--dasar) 65%,color-mix(in srgb,var(--dasar) 60%,#7fe3ff));border-bottom:4px solid #ffc53d}
+.merek h1 span{color:#c4f2ff}
+@media(prefers-color-scheme:dark){
+:root{--bg:color-mix(in srgb,var(--dasar) 18%,#1b2a35);--c:color-mix(in srgb,var(--dasar) 18%,#273b49);--l:color-mix(in srgb,var(--dasar) 30%,#4d6777)}
+#f input,#f select,#f textarea{background:color-mix(in srgb,var(--dasar) 12%,#172935);border-color:#63899d}}
+.warna{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.warna button{width:36px;height:36px;padding:0;border:2px solid #fff6;border-radius:50%}
+.warna button[aria-pressed=true]{border:3px solid #fff}
+.kode{display:flex;gap:8px}
+aside .kode input[type=color]{width:52px;height:42px;padding:3px;cursor:pointer}
+aside .kode input[type=text]{flex:1;min-width:0}
+
+/* Kecerahan: tidak terlalu terang */
+body>aside{background:color-mix(in srgb,var(--dasar) 28%,#092a3e);--c:color-mix(in srgb,var(--dasar) 22%,#113a51)}
+.merek{filter:brightness(.9)}
+@media(prefers-color-scheme:dark){
+:root{--bg:color-mix(in srgb,var(--dasar) 10%,#101e28);--c:color-mix(in srgb,var(--dasar) 10%,#182b37);--l:color-mix(in srgb,var(--dasar) 22%,#33505f)}
+#f input,#f select,#f textarea{background:color-mix(in srgb,var(--dasar) 6%,#0d1a23);border-color:#527a8e}}
+
+/* Petunjuk urutan kerja */
+.langkah{display:flex;flex-wrap:wrap;gap:8px 28px;padding:12px 18px;margin-top:12px;margin-bottom:12px;background:var(--c);border:1px solid var(--l);border-radius:12px;list-style:none;counter-reset:n;font-weight:600}
+.langkah li{counter-increment:n;display:flex;align-items:center;gap:8px}
+.langkah li::before{content:counter(n);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#ffc53d;color:#1b1b1b;font-size:14px}
+aside #d .r button{white-space:nowrap;padding:6px 10px}
+
+/* Daftar vessel dengan tombol × */
+#tombolPilih{width:100%;text-align:left;background:var(--c);color:var(--t);border-color:var(--l);font-weight:500}
+#daftarVessel{margin-top:4px;border:1px solid var(--l);border-radius:8px;background:var(--c);max-height:420px;overflow:auto}
+#daftarVessel .baris{display:flex;align-items:center}
+#daftarVessel .baris:hover{background:#ffffff1a}
+#daftarVessel button{background:none;border:0;border-radius:0;color:var(--t);font-weight:500;padding:8px 10px}
+#daftarVessel button:not(.x){flex:1;text-align:left;font-size:15px}
+#daftarVessel button[aria-current]{font-weight:800;color:#7fdbe8}
+#daftarVessel .x{font-size:22px;line-height:1;color:#ff8b8f}
+#daftarVessel .x:hover{background:#c62f36;color:#fff}
+#daftarVessel button:not(.x){font-size:14px;padding:8px 4px 8px 10px;line-height:1.35}
+#daftarVessel .x{padding:6px 10px}
+#tombolPilih{font-size:14.5px;padding:10px}
+
+/* Daftar dokumen ringkas tapi jelas */
+body>aside #d .r{padding:7px 2px;gap:8px}
+body>aside #d .r b{font-size:14.5px;line-height:1.3;white-space:nowrap}
+body>aside #d .r button{font-size:12.5px;padding:3px 8px;border-radius:6px}
+
+/* Daftar vessel sebagai pop-up */
+#popVessel{width:min(440px,92vw);max-height:85vh;padding:0 14px 14px;border-radius:12px;border:1px solid var(--l);background:var(--c);color:var(--t)}
+#popVessel::backdrop{background:#000a}
+#popVessel .kepala{position:sticky;top:0;background:var(--c);display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+#popVessel h2{margin:0}
+#popVessel #daftarVessel{max-height:none;margin:0;overflow:visible}
+#popVessel #daftarVessel button:not(.x){font-size:15px}
+
+/* Pop-up vessel menempel di sidebar kiri */
+#popVessel{position:fixed;inset:12px auto 12px 10px;margin:0;width:min(340px,calc(100vw - 20px));height:fit-content;max-height:calc(100vh - 24px)}
+#popVessel::backdrop{background:#0005}
+
+/* Tombol Undo / Redo */
+.langkah{align-items:center}
+.undo{display:flex;gap:8px;margin-left:auto}
+.undo button{padding:4px 12px;font-size:14px;background:transparent;border-color:var(--l);color:var(--t)}
+.undo button:disabled{opacity:.4;cursor:default;filter:none}
+/* selalu terlihat di kanan bawah saat halaman digulir */
+.undo{position:fixed;right:20px;bottom:20px;z-index:20;margin:0;padding:8px;background:var(--c);border:1px solid var(--l);border-radius:12px;box-shadow:0 6px 18px #0006}
+
+/* Pop-up info: senada dengan aplikasi */
+html body>dialog#info{width:min(440px,92vw);background:var(--c);color:var(--t);border:1px solid var(--l);border-radius:16px;padding:0 20px 14px;box-shadow:0 18px 50px #0008}
+html #info::backdrop{background:#0008}
+html #info .kepala{background:var(--c);border-bottom:1px solid var(--l);padding:14px 0 12px}
+html #info h2{font-size:17px}
+html #info .kepala button{width:34px;height:34px;padding:0;margin:0;font-size:22px;line-height:1;background:transparent;border:1px solid var(--l);border-radius:50%;color:var(--t)}
+html #info .kepala button:hover{background:#c62f36;border-color:#c62f36;color:#fff}
+html #info p{font-size:13.5px;font-weight:500;opacity:.75;margin:12px 0 4px}
+html #info dl{display:block;counter-reset:dok}
+html #info dl dt{display:flex;align-items:center;gap:12px;background:transparent;color:var(--t);border:0;border-bottom:1px solid var(--l);border-radius:0;padding:10px 0;font-size:15px;font-weight:600}
+html #info dl dt:last-of-type{border-bottom:0}
+html #info dl dt::before{content:counter(dok);flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#ffc53d;color:#1b1400;font-size:12.5px}
+html #info dl dt button{margin-left:auto;font-size:13px;padding:4px 14px;background:transparent;border:1px solid var(--l);color:var(--t);border-radius:8px}
+html #info dl dt button:hover{background:var(--a);color:var(--on)}
+html #info dd{display:none}
